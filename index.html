@@ -985,6 +985,110 @@ mark.page-match.current-match {
 #interactive-table .table-scroll::-webkit-scrollbar-corner {
   background: #eceef0;
 }
+    /* NASA-inspired featured video */
+.featured-video {
+  display: grid;
+  grid-template-columns: minmax(0, 0.85fr) minmax(0, 1.5fr);
+  align-items: center;
+  gap: clamp(28px, 5vw, 80px);
+
+  margin-top: 48px;
+  padding: clamp(28px, 5vw, 72px);
+
+  background: #08080b;
+  color: #fff;
+}
+
+.featured-video-copy,
+.featured-video-media {
+  min-width: 0;
+}
+
+.featured-video-label {
+  display: block;
+  margin-bottom: 20px;
+
+  color: #b7b7c0;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 3px;
+  text-transform: uppercase;
+}
+
+.featured-video h2 {
+  margin: 0 0 24px;
+  color: #fff;
+  font-size: clamp(30px, 3.5vw, 52px);
+  font-weight: 900;
+  line-height: 1.08;
+  letter-spacing: -1.5px;
+  text-wrap: balance;
+}
+
+.featured-video-copy > p {
+  margin: 0 0 28px;
+  color: #d0d0d7;
+  font-size: 16px;
+  line-height: 1.8;
+}
+
+.featured-video-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+
+  color: #fff;
+  font-size: 16px;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+.featured-video-link span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  width: 25px;
+  height: 25px;
+  border-radius: 50%;
+  background: #c93228;
+  color: #fff;
+}
+
+.featured-video-link:hover {
+  text-decoration: underline;
+  text-underline-offset: 5px;
+}
+
+.featured-video-copy > .featured-video-credit {
+  margin: 24px 0 0;
+  color: #aaaab5;
+  font-size: 12px;
+}
+
+.featured-video-media iframe {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  background: #000;
+}
+
+.featured-video-fallback {
+  display: inline-block;
+  margin-top: 12px;
+  color: #c7c7d1;
+  font-size: 12px;
+  text-underline-offset: 4px;
+}
+
+@media (max-width: 900px) {
+  .featured-video {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+}
   </style>
 </head>
 
@@ -1521,6 +1625,55 @@ mark.page-match.current-match {
         </figure>
       </section>
     </div>
+    <section class="featured-video" aria-labelledby="featured-video-title">
+  <div class="featured-video-copy">
+    <span class="featured-video-label">Featured Video</span>
+
+    <h2 id="featured-video-title">What Is an Exoplanet?</h2>
+
+    <p>
+      Discover worlds beyond our solar system. Learn why scientists
+      study exoplanets and what these distant worlds can reveal
+      about how planets form and evolve.
+    </p>
+
+    <a
+      class="featured-video-link"
+      href="https://science.nasa.gov/resource/video-what-is-an-exoplanet/"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Explore the NASA resource
+      <span aria-hidden="true">↗</span>
+    </a>
+
+    <p class="featured-video-credit">
+      Video credit: NASA/JPL-Caltech.
+    </p>
+  </div>
+
+  <div class="featured-video-media">
+    <iframe
+      src="https://www.youtube-nocookie.com/embed/0ZOhJe_7GrE"
+      title="What Is an Exoplanet? — NASA/JPL-Caltech"
+      width="560"
+      height="315"
+      loading="lazy"
+      referrerpolicy="strict-origin-when-cross-origin"
+      allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+      allowfullscreen
+    ></iframe>
+
+    <a
+      class="featured-video-fallback"
+      href="https://www.youtube.com/watch?v=0ZOhJe_7GrE"
+      target="_blank"
+      rel="noopener noreferrer"
+    >
+      Watch on YouTube
+    </a>
+  </div>
+</section>
   </main>
 
   <div
