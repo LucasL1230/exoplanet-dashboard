@@ -1106,6 +1106,16 @@ mark.page-match.current-match {
 .featured-video-fallback {
   color: var(--ink-soft);
 }
+    /* Frame the section using the website's light gray borders */
+.featured-video {
+  border: 1px solid var(--section-border, #c9cbd0);
+  border-top: 4px solid var(--accent, #c93228);
+}
+
+/* Matching frame around the video */
+.featured-video-media iframe {
+  border: 1px solid var(--section-border, #c9cbd0);
+}
   </style>
 </head>
 
