@@ -1,0 +1,109 @@
+nasa:
+  tap_sync_url: "https://exoplanetarchive.ipac.caltech.edu/TAP/sync"
+  table_name: "pscomppars"
+  request_timeout_seconds: 120
+  select_columns:
+    - pl_name
+    - hostname
+    - discoverymethod
+    - disc_year
+    - disc_facility
+    - pl_rade
+    - pl_bmasse
+    - pl_eqt
+    - pl_insol
+    - st_teff
+    - st_mass
+    - st_rad
+    - st_lum
+    - pl_orbsmax
+    - pl_orbeccen
+    - tran_flag
+    - pl_orbper
+    - pl_trandep
+    - pl_trandur
+    - pl_ratror
+    - pl_orbincl
+    - sy_dist
+    - sy_jmag
+    - sy_kmag
+    - sy_vmag
+    - sy_gaiamag
+    - pl_controv_flag
+
+storage:
+  raw_data_dir: "data/raw"
+  processed_data_dir: "data/processed"
+  model_dir: "data/models"
+  report_dir: "data/reports"
+  figure_dir: "data/reports/figures"
+  database_dir: "data/database"
+  archive_snapshots: true
+
+filters:
+  critical_columns:
+    - pl_name
+    - hostname
+    - pl_rade
+    - pl_eqt
+    - pl_insol
+    - st_teff
+    - st_mass
+    - st_rad
+    - pl_orbsmax
+    - tran_flag
+    - sy_dist
+  training:
+    max_radius_earth: 2.5
+    min_eqt_k: 100.0
+    max_eqt_k: 800.0
+    max_distance_pc: 300.0
+    require_transit: true
+  shortlist:
+    max_radius_earth: 1.8
+    min_eqt_k: 180.0
+    max_eqt_k: 350.0
+    max_distance_pc: 150.0
+    require_transit: true
+
+scoring:
+  earth_radius_target: 1.0
+  earth_radius_sigma: 0.45
+  eqt_target_k: 275.0
+  eqt_sigma_k: 55.0
+  log_insolation_sigma: 0.35
+  optimistic_hz_inner_insolation: 1.75
+  optimistic_hz_outer_insolation: 0.32
+  eccentricity_penalty_scale: 0.35
+  atmospheric_mean_molecular_weight_amu: 29.0
+  weights:
+    habitability: 0.50
+    detectability: 0.35
+    observability: 0.15
+
+modeling:
+  random_seed: 42
+  test_size: 0.20
+  cv_folds: 5
+  top_n_report: 25
+  candidate_models:
+    - random_forest
+    - gradient_boosting
+
+output:
+  leaderboard_filename: "latest_exoplanet_followup_leaderboard.csv"
+  scored_catalog_filename: "latest_scored_training_pool.csv"
+  shortlist_filename: "latest_shortlist_candidates.csv"
+  report_filename: "latest_observation_report.md"
+  dashboard_filename: "latest_dashboard.html"
+  final_report_filename: "latest_final_research_report.md"
+  poster_filename: "latest_science_fair_poster.html"
+  submission_paper_filename: "latest_submission_ready_paper.md"
+  speaker_notes_filename: "latest_speaker_notes_and_qa.md"
+  references_filename: "latest_references_and_bibliography.md"
+  packet_index_filename: "latest_application_packet_index.md"
+  metrics_filename: "model_metrics.json"
+  model_filename: "best_priority_model.joblib"
+  raw_snapshot_filename: "latest_pscomppars_snapshot.csv"
+  database_filename: "exoplanet_priority.db"
+  run_history_filename: "pipeline_run_history.csv"
