@@ -64,4 +64,5 @@ It automatically updates from NASA data, stores historical runs in SQLite, expor
 
 ## 7. Change Notes
 
-- This run establishes the initial historical baseline.
+- New top-10 entries since the previous run: none
+- Removed top-10 entries since the previous run: none

@@ -30,7 +30,7 @@ Can a student-built automated pipeline use live NASA exoplanet data to prioritiz
 
 ## Current Run Summary
 
-- Run timestamp (UTC): 2026-12-17T04-31-56Z
+- Run timestamp (UTC): 2026-12-17T04-33-45Z
 - Raw catalog rows: 6419
 - Training-pool rows: 427
 - Strict shortlist rows: 28
@@ -61,7 +61,8 @@ Can a student-built automated pipeline use live NASA exoplanet data to prioritiz
 
 ## Change Tracking
 
-- No previous leaderboard was available; this run sets the baseline.
+- New top-10 entries: none
+- Removed top-10 entries: none
 
 ## Supporting Materials
 
@@ -87,6 +88,7 @@ Can a student-built automated pipeline use live NASA exoplanet data to prioritiz
 | run_timestamp_utc | raw_rows | clean_rows | training_rows | shortlist_rows | selected_model | test_mae | test_rmse | test_r2 | cv_mae_mean | cv_r2_mean |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-17T04-31-56Z | 6419 | 6374 | 427 | 28 | gradient_boosting | 2.469 | 3.536 | 0.924 | 2.271 | 0.936 |
+| 2026-12-17T04-33-45Z | 6419 | 6374 | 427 | 28 | gradient_boosting | 2.469 | 3.536 | 0.924 | 2.271 | 0.936 |
 
 ## Conclusion
 

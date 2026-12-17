@@ -10,11 +10,11 @@
     },
     "random_forest": {
       "cv_mae_mean": 2.952622435518798,
-      "cv_mae_std": 0.2969761546308341,
+      "cv_mae_std": 0.2969761546308342,
       "cv_r2_mean": 0.8916569963642793,
-      "test_mae": 3.339332405066446,
-      "test_r2": 0.855294562562451,
-      "test_rmse": 4.888930599588519
+      "test_mae": 3.3393324050664477,
+      "test_r2": 0.8552945625624508,
+      "test_rmse": 4.8889305995885195
     }
   },
   "feature_columns": [
@@ -126,7 +126,7 @@
     "cv_mae_mean": 2.2706097533910685,
     "cv_r2_mean": 0.9359325057125822,
     "raw_rows": 6419,
-    "run_timestamp_utc": "2026-12-17T04-31-56Z",
+    "run_timestamp_utc": "2026-12-17T04-33-45Z",
     "selected_model": "gradient_boosting",
     "shortlist_rows": 28,
     "test_mae": 2.4694669649731873,
