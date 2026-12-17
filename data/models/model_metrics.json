@@ -1,0 +1,137 @@
+{
+  "candidate_evaluations": {
+    "gradient_boosting": {
+      "cv_mae_mean": 2.2706097533910685,
+      "cv_mae_std": 0.11770345088429612,
+      "cv_r2_mean": 0.9359325057125822,
+      "test_mae": 2.4694669649731873,
+      "test_r2": 0.9243130611060532,
+      "test_rmse": 3.535752991783127
+    },
+    "random_forest": {
+      "cv_mae_mean": 2.952622435518798,
+      "cv_mae_std": 0.2969761546308341,
+      "cv_r2_mean": 0.8916569963642793,
+      "test_mae": 3.339332405066446,
+      "test_r2": 0.855294562562451,
+      "test_rmse": 4.888930599588519
+    }
+  },
+  "feature_columns": [
+    "pl_rade",
+    "pl_eqt",
+    "pl_insol",
+    "st_teff",
+    "st_mass",
+    "st_rad",
+    "pl_orbsmax",
+    "pl_orbeccen",
+    "pl_orbper",
+    "pl_trandep",
+    "pl_trandur",
+    "pl_ratror",
+    "pl_orbincl",
+    "sy_dist",
+    "preferred_mag",
+    "mass_for_signal_earth",
+    "gravity_earth",
+    "atmospheric_signal_ppm",
+    "transit_depth_ppm",
+    "hz_flag"
+  ],
+  "feature_importance": [
+    {
+      "feature": "st_mass",
+      "importance": 0.4926421667874968
+    },
+    {
+      "feature": "st_rad",
+      "importance": 0.15113086457631064
+    },
+    {
+      "feature": "pl_insol",
+      "importance": 0.10622491881204961
+    },
+    {
+      "feature": "sy_dist",
+      "importance": 0.07845887582907729
+    },
+    {
+      "feature": "mass_for_signal_earth",
+      "importance": 0.04572876569387126
+    },
+    {
+      "feature": "pl_rade",
+      "importance": 0.035990829829569686
+    },
+    {
+      "feature": "pl_eqt",
+      "importance": 0.02488267448154824
+    },
+    {
+      "feature": "st_teff",
+      "importance": 0.013660752142008393
+    },
+    {
+      "feature": "pl_orbper",
+      "importance": 0.009867621659791595
+    },
+    {
+      "feature": "hz_flag",
+      "importance": 0.007512896369538975
+    },
+    {
+      "feature": "atmospheric_signal_ppm",
+      "importance": 0.006590452279058554
+    },
+    {
+      "feature": "pl_orbsmax",
+      "importance": 0.004500407288367454
+    },
+    {
+      "feature": "pl_trandur",
+      "importance": 0.004410143407905369
+    },
+    {
+      "feature": "pl_orbincl",
+      "importance": 0.004109887782490332
+    },
+    {
+      "feature": "gravity_earth",
+      "importance": 0.003984502356930313
+    },
+    {
+      "feature": "preferred_mag",
+      "importance": 0.0032505313921314745
+    },
+    {
+      "feature": "transit_depth_ppm",
+      "importance": 0.0030520949614197324
+    },
+    {
+      "feature": "pl_orbeccen",
+      "importance": 0.0019671435446102343
+    },
+    {
+      "feature": "pl_trandep",
+      "importance": 0.0014653748350778447
+    },
+    {
+      "feature": "pl_ratror",
+      "importance": 0.0005690959707461748
+    }
+  ],
+  "summary": {
+    "clean_rows": 6374,
+    "cv_mae_mean": 2.2706097533910685,
+    "cv_r2_mean": 0.9359325057125822,
+    "raw_rows": 6419,
+    "run_timestamp_utc": "2026-12-17T04-31-56Z",
+    "selected_model": "gradient_boosting",
+    "shortlist_rows": 28,
+    "test_mae": 2.4694669649731873,
+    "test_r2": 0.9243130611060532,
+    "test_rmse": 3.535752991783127,
+    "training_rows": 427
+  }
+}

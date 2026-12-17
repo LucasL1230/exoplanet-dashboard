@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Science Fair Poster</title>
+  <style>
+    :root {
+      --bg: #fff8ef;
+      --panel: #fffdf8;
+      --ink: #1d2430;
+      --soft: #596574;
+      --accent: #ba6236;
+      --cool: #2f6d79;
+      --line: rgba(29, 36, 48, 0.14);
+    }
+
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      background:
+        linear-gradient(135deg, rgba(186,98,54,0.10), transparent 30%),
+        linear-gradient(215deg, rgba(47,109,121,0.10), transparent 28%),
+        var(--bg);
+      color: var(--ink);
+      font-family: "Avenir Next", "Segoe UI", sans-serif;
+    }
+    .poster {
+      width: min(1380px, calc(100% - 28px));
+      margin: 0 auto;
+      padding: 20px 0 28px;
+    }
+    .hero {
+      padding: 28px;
+      border-radius: 26px;
+      background: linear-gradient(120deg, rgba(255,255,255,0.96), rgba(255,245,232,0.94));
+      border: 1px solid var(--line);
+    }
+    h1, h2 {
+      font-family: "Iowan Old Style", "Palatino Linotype", serif;
+      letter-spacing: -0.02em;
+    }
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(2.2rem, 4vw, 3.5rem);
+      line-height: 1.02;
+    }
+    .subtitle {
+      margin: 0;
+      color: var(--soft);
+      font-size: 1.05rem;
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: 0.9fr 1.1fr 0.9fr;
+      gap: 18px;
+      margin-top: 18px;
+    }
+    .grid > *,
+    .panel,
+    .table-scroll {
+      min-width: 0;
+    }
+    .panel {
+      padding: 18px;
+      border-radius: 22px;
+      border: 1px solid var(--line);
+      background: var(--panel);
+    }
+    h2 {
+      margin: 0 0 10px;
+      font-size: 1.45rem;
+    }
+    p, li {
+      color: var(--soft);
+      font-size: 0.97rem;
+      line-height: 1.52;
+    }
+    ul {
+      margin: 0;
+      padding-left: 18px;
+    }
+    .metric-strip {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .metric {
+      padding: 14px;
+      border-radius: 18px;
+      background: rgba(47,109,121,0.07);
+      border: 1px solid rgba(47,109,121,0.14);
+    }
+    .metric strong {
+      display: block;
+      color: var(--cool);
+      font-size: 1.45rem;
+    }
+    .table-scroll {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: auto;
+      overflow-y: hidden;
+      -webkit-overflow-scrolling: touch;
+      padding-bottom: 4px;
+    }
+    table {
+      width: max-content;
+      min-width: 100%;
+      border-collapse: collapse;
+      margin-top: 12px;
+    }
+    th {
+      text-align: left;
+      font-size: 0.78rem;
+      letter-spacing: 0.05em;
+      text-transform: uppercase;
+      color: var(--soft);
+      padding: 10px 8px;
+      background: rgba(186,98,54,0.08);
+    }
+    td {
+      padding: 10px 8px;
+      border-top: 1px solid var(--line);
+      font-size: 0.9rem;
+    }
+    .figure-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 12px;
+      margin-top: 12px;
+    }
+    .figure-card {
+      margin: 0;
+    }
+    .figure-card img {
+      width: 100%;
+      border-radius: 16px;
+      border: 1px solid var(--line);
+      display: block;
+      background: white;
+    }
+    .figure-card figcaption {
+      margin-top: 6px;
+      color: var(--soft);
+      font-size: 0.85rem;
+    }
+    .callout {
+      padding: 14px 16px;
+      border-radius: 18px;
+      background: rgba(186,98,54,0.08);
+      color: var(--ink);
+    }
+    @media print {
+      body { background: white; }
+      .poster { width: 100%; margin: 0; padding: 0; }
+    }
+    @media (max-width: 1080px) {
+      .grid { grid-template-columns: 1fr; }
+      .metric-strip { grid-template-columns: repeat(2, 1fr); }
+    }
+    @media (max-width: 720px) {
+      .poster { width: min(1380px, calc(100% - 20px)); padding: 16px 0 24px; }
+      .hero,
+      .panel { padding: 16px; }
+      h2 { font-size: 1.25rem; }
+      .figure-grid { grid-template-columns: 1fr; }
+    }
+    @media (max-width: 480px) {
+      .metric-strip { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <main class="poster">
+    <section class="hero">
+      <h1>An Automated Machine Learning Pipeline for Prioritizing Exoplanets for Atmospheric Biosignature Follow-up Observations</h1>
+      <p class="subtitle">A student-built NASA data pipeline for ranking transiting exoplanets that may be strong future atmospheric spectroscopy targets.</p>
+      <div class="metric-strip">
+        <div class="metric">Raw Catalog<strong>6419</strong></div>
+        <div class="metric">Training Pool<strong>427</strong></div>
+        <div class="metric">Shortlist<strong>28</strong></div>
+        <div class="metric">Test R²<strong>0.924</strong></div>
+      </div>
+    </section>
+
+    <section class="grid">
+      <section class="panel">
+        <h2>Question</h2>
+        <p>Can public NASA exoplanet data be turned into an automated system that ranks promising targets for atmospheric follow-up?</p>
+        <h2>Data Source</h2>
+        <ul>
+          <li>NASA Exoplanet Archive</li>
+          <li>`pscomppars` composite table</li>
+          <li>TAP API for automated updates</li>
+        </ul>
+        <h2>Methods</h2>
+        <ul>
+          <li>Download newest confirmed planet parameters</li>
+          <li>Clean and filter small transiting planets</li>
+          <li>Engineer habitability and detectability features</li>
+          <li>Train machine-learning regressors</li>
+          <li>Export ranked targets, reports, and visuals</li>
+        </ul>
+      </section>
+
+      <section class="panel">
+        <h2>Top Current Targets</h2>
+        <div class="table-scroll"><table><thead><tr><th>priority_rank</th><th>pl_name</th><th>follow_up_priority_score</th><th>pl_rade</th><th>pl_eqt</th><th>sy_dist</th></tr></thead><tbody><tr><td>1</td><td>TRAPPIST-1 d</td><td>89.824</td><td>0.788</td><td>286.200</td><td>12.430</td></tr><tr><td>2</td><td>TRAPPIST-1 e</td><td>88.508</td><td>0.920</td><td>249.700</td><td>12.430</td></tr><tr><td>3</td><td>TRAPPIST-1 c</td><td>80.885</td><td>1.097</td><td>339.700</td><td>12.430</td></tr><tr><td>4</td><td>TRAPPIST-1 f</td><td>78.519</td><td>1.045</td><td>217.700</td><td>12.430</td></tr><tr><td>5</td><td>Gliese 12 b</td><td>78.056</td><td>0.930</td><td>314.600</td><td>12.210</td></tr><tr><td>6</td><td>TOI-700 e</td><td>73.953</td><td>0.919</td><td>272.900</td><td>31.126</td></tr><tr><td>7</td><td>Kepler-1649 c</td><td>73.859</td><td>1.060</td><td>234</td><td>92.191</td></tr><tr><td>8</td><td>Kepler-1649 b</td><td>72.595</td><td>1.017</td><td>307</td><td>92.191</td></tr></tbody></table></div>
+        <div class="callout">
+          <strong>Current lead target:</strong> TRAPPIST-1 d<br />
+          <strong>Selected model:</strong> gradient_boosting<br />
+          <strong>Run timestamp:</strong> 2026-12-17T04-31-56Z
+        </div>
+        <h2>Interpretation</h2>
+        <p>
+          The ranking balances habitability-related physics with observational practicality. It does not claim to detect life.
+          Instead, it prioritizes which planets may deserve more atmospheric follow-up attention first.
+        </p>
+      </section>
+
+      <section class="panel">
+        <h2>Visual Results</h2>
+        <div class="figure-grid">
+          <figure class="figure-card"><img src="figures/radius_vs_temperature.png" alt="radius_vs_temperature.png" /><figcaption>Radius Vs Temperature</figcaption></figure><figure class="figure-card"><img src="figures/habitable_zone_distribution.png" alt="habitable_zone_distribution.png" /><figcaption>Habitable Zone Distribution</figcaption></figure><figure class="figure-card"><img src="figures/top_priority_targets.png" alt="top_priority_targets.png" /><figcaption>Top Priority Targets</figcaption></figure><figure class="figure-card"><img src="figures/feature_importance.png" alt="feature_importance.png" /><figcaption>Feature Importance</figcaption></figure>
+        </div>
+        <h2>Conclusion</h2>
+        <p>
+          This project shows that live NASA exoplanet data can support a reproducible, explainable,
+          student-built decision-support system for biosignature follow-up prioritization.
+        </p>
+        <h2>Limitations</h2>
+        <ul>
+          <li>Equilibrium temperature is an imperfect climate proxy.</li>
+          <li>Atmospheric composition is mostly unknown.</li>
+          <li>Real telescope scheduling is not modeled directly.</li>
+        </ul>
+      </section>
+    </section>
+  </main>
+</body>
+</html>

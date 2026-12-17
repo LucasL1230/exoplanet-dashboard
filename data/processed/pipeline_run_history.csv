@@ -1,0 +1,2 @@
+run_timestamp_utc,raw_rows,clean_rows,training_rows,shortlist_rows,selected_model,test_mae,test_rmse,test_r2,cv_mae_mean,cv_r2_mean
+2026-12-17T04-31-56Z,6419,6374,427,28,gradient_boosting,2.4694669649731873,3.535752991783127,0.9243130611060532,2.2706097533910685,0.9359325057125822
