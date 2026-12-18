@@ -1,7 +1,7 @@
 # Exoplanet Follow-up Prioritization Report
 
 ## Run Summary
-- Run timestamp (UTC): 2026-12-18T02-05-07Z
+- Run timestamp (UTC): 2026-12-18T17-45-01Z
 - Raw catalog rows downloaded: 6429
 - Cleaned catalog rows: 6384
 - Training-pool rows: 428
@@ -43,16 +43,16 @@ The final Follow-up Priority Score combines a transparent heuristic science scor
 | 25 | K2-133 e | 54.948 | 1.73 | 296.0 | 1.8 | 75.17 |
 
 ## Changes Since Previous Run
-- New top-10 entries: TOI-700 d, LP 890-9 c
-- Removed top-10 entries: Kepler-1649 b, TRAPPIST-1 g
+- New top-10 entries: none
+- Removed top-10 entries: none
 - Largest positive rank changes:
 | pl_name | previous_rank | current_rank | rank_change | score_change |
 | --- | --- | --- | --- | --- |
-| TOI-700 e | 6 | 6 | 0 | 0.105 |
-| K2-72 e | 9 | 9 | 0 | 0.1 |
-| Gliese 12 b | 5 | 5 | 0 | -0.31 |
-| TRAPPIST-1 c | 3 | 3 | 0 | -0.546 |
-| TRAPPIST-1 f | 4 | 4 | 0 | -0.585 |
+| TRAPPIST-1 d | 1 | 1 | 0 | 0.0 |
+| TRAPPIST-1 e | 2 | 2 | 0 | 0.0 |
+| TRAPPIST-1 c | 3 | 3 | 0 | 0.0 |
+| TRAPPIST-1 f | 4 | 4 | 0 | 0.0 |
+| Gliese 12 b | 5 | 5 | 0 | 0.0 |
 
 ## Recent Run History
 | run_timestamp_utc | raw_rows | clean_rows | training_rows | shortlist_rows | selected_model | test_mae | test_rmse | test_r2 | cv_mae_mean | cv_r2_mean |
@@ -60,6 +60,7 @@ The final Follow-up Priority Score combines a transparent heuristic science scor
 | 2026-12-17T04-31-56Z | 6419 | 6374 | 427 | 28 | gradient_boosting | 2.469 | 3.536 | 0.924 | 2.271 | 0.936 |
 | 2026-12-17T04-33-45Z | 6419 | 6374 | 427 | 28 | gradient_boosting | 2.469 | 3.536 | 0.924 | 2.271 | 0.936 |
 | 2026-12-18T02-05-07Z | 6429 | 6384 | 428 | 28 | gradient_boosting | 1.954 | 2.723 | 0.962 | 2.139 | 0.946 |
+| 2026-12-18T17-45-01Z | 6429 | 6384 | 428 | 28 | gradient_boosting | 1.954 | 2.723 | 0.962 | 2.139 | 0.946 |
 
 ## Generated Figures
 - radius_vs_temperature.png

@@ -17,7 +17,7 @@ Atmospheric follow-up observations are expensive, and the known exoplanet popula
 - Data source: NASA Exoplanet Archive
 - Table: `pscomppars`
 - Retrieval method: TAP synchronous API query
-- Current run timestamp (UTC): 2026-12-18T02-05-07Z
+- Current run timestamp (UTC): 2026-12-18T17-45-01Z
 - Current raw catalog size: 6429
 
 ## 3. Methods
@@ -78,8 +78,8 @@ The current outputs suggest that the shortlist is dominated by compact transitin
 
 ## 6. Change Tracking
 
-- New top-10 entries: TOI-700 d, LP 890-9 c
-- Removed top-10 entries: Kepler-1649 b, TRAPPIST-1 g
+- New top-10 entries: none
+- Removed top-10 entries: none
 
 ## 7. Limitations
 
@@ -114,6 +114,7 @@ The current outputs suggest that the shortlist is dominated by compact transitin
 | 2026-12-17T04-31-56Z | 6419 | 6374 | 427 | 28 | gradient_boosting | 2.469 | 3.536 | 0.924 | 2.271 | 0.936 |
 | 2026-12-17T04-33-45Z | 6419 | 6374 | 427 | 28 | gradient_boosting | 2.469 | 3.536 | 0.924 | 2.271 | 0.936 |
 | 2026-12-18T02-05-07Z | 6429 | 6384 | 428 | 28 | gradient_boosting | 1.954 | 2.723 | 0.962 | 2.139 | 0.946 |
+| 2026-12-18T17-45-01Z | 6429 | 6384 | 428 | 28 | gradient_boosting | 1.954 | 2.723 | 0.962 | 2.139 | 0.946 |
 
 ## 12. Conclusion
 

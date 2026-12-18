@@ -64,5 +64,5 @@ It automatically updates from NASA data, stores historical runs in SQLite, expor
 
 ## 7. Change Notes
 
-- New top-10 entries since the previous run: TOI-700 d, LP 890-9 c
-- Removed top-10 entries since the previous run: Kepler-1649 b, TRAPPIST-1 g
+- New top-10 entries since the previous run: none
+- Removed top-10 entries since the previous run: none
