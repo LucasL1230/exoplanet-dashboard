@@ -17,8 +17,8 @@ Atmospheric follow-up observations are expensive, and the known exoplanet popula
 - Data source: NASA Exoplanet Archive
 - Table: `pscomppars`
 - Retrieval method: TAP synchronous API query
-- Current run timestamp (UTC): 2026-12-17T04-33-45Z
-- Current raw catalog size: 6419
+- Current run timestamp (UTC): 2026-12-18T02-05-07Z
+- Current raw catalog size: 6429
 
 ## 3. Methods
 
@@ -36,12 +36,12 @@ The heuristic science score serves as a physics-informed pseudo-label. Candidate
 
 ## 4. Results
 
-- Training-pool size: 427
+- Training-pool size: 428
 - Strict shortlist size: 28
 - Selected model: gradient_boosting
-- Test MAE: 2.469
-- Test RMSE: 3.536
-- Test R²: 0.924
+- Test MAE: 1.954
+- Test RMSE: 2.723
+- Test R²: 0.962
 - Habitable-zone proxy members in shortlist: 13
 - Nearest shortlisted target: Gliese 12 b
 
@@ -49,28 +49,28 @@ The heuristic science score serves as a physics-informed pseudo-label. Candidate
 
 | priority_rank | pl_name | follow_up_priority_score | pl_rade | pl_eqt | pl_insol | sy_dist | discoverymethod |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | TRAPPIST-1 d | 89.824 | 0.788 | 286.200 | 1.115 | 12.430 | Transit |
-| 2 | TRAPPIST-1 e | 88.508 | 0.920 | 249.700 | 0.646 | 12.430 | Transit |
-| 3 | TRAPPIST-1 c | 80.885 | 1.097 | 339.700 | 2.214 | 12.430 | Transit |
-| 4 | TRAPPIST-1 f | 78.519 | 1.045 | 217.700 | 0.373 | 12.430 | Transit |
-| 5 | Gliese 12 b | 78.056 | 0.930 | 314.600 | 1.620 | 12.210 | Transit |
-| 6 | TOI-700 e | 73.953 | 0.919 | 272.900 | 1.270 | 31.126 | Transit |
-| 7 | Kepler-1649 c | 73.859 | 1.060 | 234 | 0.750 | 92.191 | Transit |
-| 8 | Kepler-1649 b | 72.595 | 1.017 | 307 | 2.208 | 92.191 | Transit |
-| 9 | K2-72 e | 71.534 | 1.290 | 286.340 | 1.200 | 66.432 | Transit |
-| 10 | TRAPPIST-1 g | 71.452 | 1.129 | 197.300 | 0.252 | 12.430 | Transit |
-| 11 | LP 890-9 c | 71.265 | 1.367 | 272 | 0.906 | 32.430 | Transit |
-| 12 | TOI-700 d | 71.102 | 1.145 | 268.800 | 0.850 | 31.126 | Transit |
+| 1 | TRAPPIST-1 d | 88.187 | 0.788 | 286.200 | 1.115 | 12.430 | Transit |
+| 2 | TRAPPIST-1 e | 87.892 | 0.920 | 249.700 | 0.646 | 12.430 | Transit |
+| 3 | TRAPPIST-1 c | 80.339 | 1.097 | 339.700 | 2.214 | 12.430 | Transit |
+| 4 | TRAPPIST-1 f | 77.934 | 1.045 | 217.700 | 0.373 | 12.430 | Transit |
+| 5 | Gliese 12 b | 77.746 | 0.930 | 314.600 | 1.620 | 12.210 | Transit |
+| 6 | TOI-700 e | 74.058 | 0.919 | 272.900 | 1.270 | 31.126 | Transit |
+| 7 | TOI-700 d | 73.317 | 1.145 | 268.800 | 0.850 | 31.126 | Transit |
+| 8 | LP 890-9 c | 72.586 | 1.367 | 272 | 0.906 | 32.430 | Transit |
+| 9 | K2-72 e | 71.634 | 1.290 | 286.340 | 1.200 | 66.432 | Transit |
+| 10 | Kepler-1649 c | 71.497 | 1.060 | 234 | 0.750 | 92.191 | Transit |
+| 11 | TRAPPIST-1 g | 71.013 | 1.129 | 197.300 | 0.252 | 12.430 | Transit |
+| 12 | TOI-715 b | 70.925 | 1.550 | 234 | 0.670 | 42.405 | Transit |
 
 ### 4.2 Most Influential Model Features
 
 | feature | importance |
 | --- | --- |
-| st_mass | 0.493 |
-| st_rad | 0.151 |
-| pl_insol | 0.106 |
-| sy_dist | 0.079 |
-| mass_for_signal_earth | 0.046 |
+| st_mass | 0.398 |
+| st_rad | 0.123 |
+| pl_insol | 0.114 |
+| sy_dist | 0.101 |
+| st_teff | 0.096 |
 
 ## 5. Discussion
 
@@ -78,8 +78,8 @@ The current outputs suggest that the shortlist is dominated by compact transitin
 
 ## 6. Change Tracking
 
-- New top-10 entries: none
-- Removed top-10 entries: none
+- New top-10 entries: TOI-700 d, LP 890-9 c
+- Removed top-10 entries: Kepler-1649 b, TRAPPIST-1 g
 
 ## 7. Limitations
 
@@ -113,6 +113,7 @@ The current outputs suggest that the shortlist is dominated by compact transitin
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-17T04-31-56Z | 6419 | 6374 | 427 | 28 | gradient_boosting | 2.469 | 3.536 | 0.924 | 2.271 | 0.936 |
 | 2026-12-17T04-33-45Z | 6419 | 6374 | 427 | 28 | gradient_boosting | 2.469 | 3.536 | 0.924 | 2.271 | 0.936 |
+| 2026-12-18T02-05-07Z | 6429 | 6384 | 428 | 28 | gradient_boosting | 1.954 | 2.723 | 0.962 | 2.139 | 0.946 |
 
 ## 12. Conclusion
 

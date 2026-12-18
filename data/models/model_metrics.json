@@ -1,20 +1,20 @@
 {
   "candidate_evaluations": {
     "gradient_boosting": {
-      "cv_mae_mean": 2.2706097533910685,
-      "cv_mae_std": 0.11770345088429612,
-      "cv_r2_mean": 0.9359325057125822,
-      "test_mae": 2.4694669649731873,
-      "test_r2": 0.9243130611060532,
-      "test_rmse": 3.535752991783127
+      "cv_mae_mean": 2.139071455906227,
+      "cv_mae_std": 0.1868547708258133,
+      "cv_r2_mean": 0.9458001918290087,
+      "test_mae": 1.9536800601813487,
+      "test_r2": 0.9618082238293124,
+      "test_rmse": 2.7232384446460793
     },
     "random_forest": {
-      "cv_mae_mean": 2.952622435518798,
-      "cv_mae_std": 0.2969761546308342,
-      "cv_r2_mean": 0.8916569963642793,
-      "test_mae": 3.3393324050664477,
-      "test_r2": 0.8552945625624508,
-      "test_rmse": 4.8889305995885195
+      "cv_mae_mean": 2.8102306614397063,
+      "cv_mae_std": 0.3383594013825562,
+      "cv_r2_mean": 0.9030568865444476,
+      "test_mae": 2.833441856687303,
+      "test_r2": 0.9110754486869055,
+      "test_rmse": 4.155388012187087
     }
   },
   "feature_columns": [
@@ -42,96 +42,96 @@
   "feature_importance": [
     {
       "feature": "st_mass",
-      "importance": 0.4926421667874968
+      "importance": 0.3977295376289538
     },
     {
       "feature": "st_rad",
-      "importance": 0.15113086457631064
+      "importance": 0.12258194844451531
     },
     {
       "feature": "pl_insol",
-      "importance": 0.10622491881204961
+      "importance": 0.11380721446551685
     },
     {
       "feature": "sy_dist",
-      "importance": 0.07845887582907729
-    },
-    {
-      "feature": "mass_for_signal_earth",
-      "importance": 0.04572876569387126
-    },
-    {
-      "feature": "pl_rade",
-      "importance": 0.035990829829569686
-    },
-    {
-      "feature": "pl_eqt",
-      "importance": 0.02488267448154824
+      "importance": 0.10080297578205544
     },
     {
       "feature": "st_teff",
-      "importance": 0.013660752142008393
+      "importance": 0.09597241872892223
     },
     {
-      "feature": "pl_orbper",
-      "importance": 0.009867621659791595
+      "feature": "mass_for_signal_earth",
+      "importance": 0.0439320519471448
+    },
+    {
+      "feature": "pl_rade",
+      "importance": 0.040181549610419726
+    },
+    {
+      "feature": "pl_eqt",
+      "importance": 0.03572535621995502
     },
     {
       "feature": "hz_flag",
-      "importance": 0.007512896369538975
+      "importance": 0.01076016055895391
     },
     {
       "feature": "atmospheric_signal_ppm",
-      "importance": 0.006590452279058554
+      "importance": 0.010604449851255346
     },
     {
-      "feature": "pl_orbsmax",
-      "importance": 0.004500407288367454
-    },
-    {
-      "feature": "pl_trandur",
-      "importance": 0.004410143407905369
+      "feature": "pl_orbper",
+      "importance": 0.007941528106438932
     },
     {
       "feature": "pl_orbincl",
-      "importance": 0.004109887782490332
+      "importance": 0.004843970536789377
     },
     {
-      "feature": "gravity_earth",
-      "importance": 0.003984502356930313
+      "feature": "pl_orbsmax",
+      "importance": 0.0031544106146209274
     },
     {
       "feature": "preferred_mag",
-      "importance": 0.0032505313921314745
+      "importance": 0.0029836754862033
     },
     {
-      "feature": "transit_depth_ppm",
-      "importance": 0.0030520949614197324
+      "feature": "gravity_earth",
+      "importance": 0.0022287811714199217
+    },
+    {
+      "feature": "pl_trandur",
+      "importance": 0.001702769302774976
     },
     {
       "feature": "pl_orbeccen",
-      "importance": 0.0019671435446102343
-    },
-    {
-      "feature": "pl_trandep",
-      "importance": 0.0014653748350778447
+      "importance": 0.0016589259782928375
     },
     {
       "feature": "pl_ratror",
-      "importance": 0.0005690959707461748
+      "importance": 0.0012475706605346501
+    },
+    {
+      "feature": "pl_trandep",
+      "importance": 0.0012323229720865765
+    },
+    {
+      "feature": "transit_depth_ppm",
+      "importance": 0.0009083819331458598
     }
   ],
   "summary": {
-    "clean_rows": 6374,
-    "cv_mae_mean": 2.2706097533910685,
-    "cv_r2_mean": 0.9359325057125822,
-    "raw_rows": 6419,
-    "run_timestamp_utc": "2026-12-17T04-33-45Z",
+    "clean_rows": 6384,
+    "cv_mae_mean": 2.139071455906227,
+    "cv_r2_mean": 0.9458001918290087,
+    "raw_rows": 6429,
+    "run_timestamp_utc": "2026-12-18T02-05-07Z",
     "selected_model": "gradient_boosting",
     "shortlist_rows": 28,
-    "test_mae": 2.4694669649731873,
-    "test_r2": 0.9243130611060532,
-    "test_rmse": 3.535752991783127,
-    "training_rows": 427
+    "test_mae": 1.9536800601813487,
+    "test_r2": 0.9618082238293124,
+    "test_rmse": 2.7232384446460793,
+    "training_rows": 428
   }
 }

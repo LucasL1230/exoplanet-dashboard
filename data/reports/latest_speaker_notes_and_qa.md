@@ -19,8 +19,8 @@ I built an automated research pipeline that downloads live exoplanet data from t
 - Current top target: TRAPPIST-1 d
 - Second-ranked target: TRAPPIST-1 e
 - Current selected model: gradient_boosting
-- Current test R²: 0.924
-- Current training-pool size: 427
+- Current test R²: 0.962
+- Current training-pool size: 428
 - Most influential model features right now: st_mass, st_rad, pl_insol, sy_dist
 
 ## 4. Questions You Should Expect
@@ -64,5 +64,5 @@ It automatically updates from NASA data, stores historical runs in SQLite, expor
 
 ## 7. Change Notes
 
-- New top-10 entries since the previous run: none
-- Removed top-10 entries since the previous run: none
+- New top-10 entries since the previous run: TOI-700 d, LP 890-9 c
+- Removed top-10 entries since the previous run: Kepler-1649 b, TRAPPIST-1 g

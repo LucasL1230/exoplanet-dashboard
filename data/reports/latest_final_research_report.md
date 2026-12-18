@@ -30,13 +30,13 @@ Can a student-built automated pipeline use live NASA exoplanet data to prioritiz
 
 ## Current Run Summary
 
-- Run timestamp (UTC): 2026-12-17T04-33-45Z
-- Raw catalog rows: 6419
-- Training-pool rows: 427
+- Run timestamp (UTC): 2026-12-18T02-05-07Z
+- Raw catalog rows: 6429
+- Training-pool rows: 428
 - Strict shortlist rows: 28
 - Selected model: gradient_boosting
-- Test MAE: 2.469
-- Test R²: 0.924
+- Test MAE: 1.954
+- Test R²: 0.962
 
 ## Key Observations
 
@@ -48,21 +48,21 @@ Can a student-built automated pipeline use live NASA exoplanet data to prioritiz
 
 | priority_rank | pl_name | follow_up_priority_score | pl_rade | pl_eqt | pl_insol | sy_dist | discoverymethod |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| 1 | TRAPPIST-1 d | 89.824 | 0.788 | 286.200 | 1.115 | 12.430 | Transit |
-| 2 | TRAPPIST-1 e | 88.508 | 0.920 | 249.700 | 0.646 | 12.430 | Transit |
-| 3 | TRAPPIST-1 c | 80.885 | 1.097 | 339.700 | 2.214 | 12.430 | Transit |
-| 4 | TRAPPIST-1 f | 78.519 | 1.045 | 217.700 | 0.373 | 12.430 | Transit |
-| 5 | Gliese 12 b | 78.056 | 0.930 | 314.600 | 1.620 | 12.210 | Transit |
-| 6 | TOI-700 e | 73.953 | 0.919 | 272.900 | 1.270 | 31.126 | Transit |
-| 7 | Kepler-1649 c | 73.859 | 1.060 | 234 | 0.750 | 92.191 | Transit |
-| 8 | Kepler-1649 b | 72.595 | 1.017 | 307 | 2.208 | 92.191 | Transit |
-| 9 | K2-72 e | 71.534 | 1.290 | 286.340 | 1.200 | 66.432 | Transit |
-| 10 | TRAPPIST-1 g | 71.452 | 1.129 | 197.300 | 0.252 | 12.430 | Transit |
+| 1 | TRAPPIST-1 d | 88.187 | 0.788 | 286.200 | 1.115 | 12.430 | Transit |
+| 2 | TRAPPIST-1 e | 87.892 | 0.920 | 249.700 | 0.646 | 12.430 | Transit |
+| 3 | TRAPPIST-1 c | 80.339 | 1.097 | 339.700 | 2.214 | 12.430 | Transit |
+| 4 | TRAPPIST-1 f | 77.934 | 1.045 | 217.700 | 0.373 | 12.430 | Transit |
+| 5 | Gliese 12 b | 77.746 | 0.930 | 314.600 | 1.620 | 12.210 | Transit |
+| 6 | TOI-700 e | 74.058 | 0.919 | 272.900 | 1.270 | 31.126 | Transit |
+| 7 | TOI-700 d | 73.317 | 1.145 | 268.800 | 0.850 | 31.126 | Transit |
+| 8 | LP 890-9 c | 72.586 | 1.367 | 272 | 0.906 | 32.430 | Transit |
+| 9 | K2-72 e | 71.634 | 1.290 | 286.340 | 1.200 | 66.432 | Transit |
+| 10 | Kepler-1649 c | 71.497 | 1.060 | 234 | 0.750 | 92.191 | Transit |
 
 ## Change Tracking
 
-- New top-10 entries: none
-- Removed top-10 entries: none
+- New top-10 entries: TOI-700 d, LP 890-9 c
+- Removed top-10 entries: Kepler-1649 b, TRAPPIST-1 g
 
 ## Supporting Materials
 
@@ -89,6 +89,7 @@ Can a student-built automated pipeline use live NASA exoplanet data to prioritiz
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | 2026-12-17T04-31-56Z | 6419 | 6374 | 427 | 28 | gradient_boosting | 2.469 | 3.536 | 0.924 | 2.271 | 0.936 |
 | 2026-12-17T04-33-45Z | 6419 | 6374 | 427 | 28 | gradient_boosting | 2.469 | 3.536 | 0.924 | 2.271 | 0.936 |
+| 2026-12-18T02-05-07Z | 6429 | 6384 | 428 | 28 | gradient_boosting | 1.954 | 2.723 | 0.962 | 2.139 | 0.946 |
 
 ## Conclusion
 
